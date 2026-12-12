@@ -1,0 +1,16 @@
+CREATE TABLE IF NOT EXISTS users (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  username VARCHAR(30) NOT NULL,
+  password_hash VARCHAR(255) NOT NULL,
+  PRIMARY KEY (id),
+  UNIQUE (username)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS entries (
+  user_id INT UNSIGNED NOT NULL,
+  entry_date DATE NOT NULL,
+  mood TINYINT UNSIGNED NOT NULL CHECK (mood BETWEEN 1 AND 5),
+  comment VARCHAR(200) NOT NULL,
+  PRIMARY KEY (user_id, entry_date),
+  FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

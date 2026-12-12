@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #edf3fd;
+  color: #172343;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  margin: auto;
+  padding: 1rem;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.7rem, 6vw, 2.4rem);
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0.5rem 0;
+}
+
+section {
+  background: white;
+  border: 1px solid #d5dff2;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  color: inherit;
+}
+
+input:not([type="radio"]),
+textarea,
+select,
+button {
+  background: white;
+  border: 1px solid #8a9ab8;
+  border-radius: 0.4rem;
+  padding: 0.4rem 0.65rem;
+}
+
+input:not([type="radio"]):not([type="hidden"]),
+textarea {
+  display: block;
+  width: 100%;
+  margin: 0.25rem 0 0.75rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+}
+
+.main-button {
+  background: #254fba;
+  color: white;
+}
+
+a {
+  color: #254fba;
+}
+
+.form-row,
+.mood-picker,
+.account-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.account-bar {
+  justify-content: space-between;
+}
+
+.form-row input[type="month"] {
+  width: auto;
+  margin: 0;
+}
+
+.mood-picker {
+  margin: 0.75rem 0;
+}
+
+.mood-picker input {
+  margin: 0;
+  accent-color: #254fba;
+}
+
+.mood-picker label {
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+.mood-picker label:has(input:checked) {
+  outline: 2px solid #172343;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.25rem;
+  text-align: center;
+  margin: 0.75rem 0;
+}
+
+.calendar-day {
+  padding: 0.25rem 0;
+  border-radius: 0.3rem;
+  background: #edf1f8;
+}
+
+.mood-1 {
+  background: #ffc9cc;
+}
+
+.mood-2 {
+  background: #ffdaaf;
+}
+
+.mood-3 {
+  background: #ffefad;
+}
+
+.mood-4 {
+  background: #daf3bc;
+}
+
+.mood-5 {
+  background: #b7ebdb;
+}
+
+.error-message {
+  color: #a52436;
+}
+
+.hint {
+  color: #435474;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  border-top: 1px solid #d5dff2;
+  padding: 0.65rem 0;
+}
+
+.entry-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

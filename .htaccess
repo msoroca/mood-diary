@@ -1,0 +1,3 @@
+<FilesMatch "^(config.*\.php|diary\.php|header\.php|login\.php|database\.sql|README\.md)$">
+    Require all denied
+</FilesMatch>
